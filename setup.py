@@ -6,7 +6,7 @@ from setuptools import setup, find_packages
 install_requires = [
     'boto3==1.11.0',
     'botocore==1.14.0',
-    'docutils==0.15.2',
+    'docutils==0.23.1',
     'jmespath==0.9.4',
     'python-dateutil==2.8.1',
     's3transfer==0.3.0',
